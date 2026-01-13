@@ -1,0 +1,7 @@
+{
+  "name": "B2B AdGenius Studio",
+  "description": "A high-end professional tool for creating B2B product advertisement materials featuring realistic scenarios and AI-driven image editing powered by Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
